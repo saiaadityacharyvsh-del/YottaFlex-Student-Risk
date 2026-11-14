@@ -1,0 +1,6 @@
+
+Flask
+pandas
+Faker
+Flask-SQLAlchemy
+pytest

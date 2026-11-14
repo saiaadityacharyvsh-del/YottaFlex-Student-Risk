@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+.env/
+
+# Secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
+.pytest_cache/
+
+# Reproducibility comparison files
+data/baseline_hashes.csv
+data/current_hashes.csv
+
+# Large generated datasets (keep locally; submit separately if required)
+data/generated/attendance_events.csv
+data/generated/json/attendance_events.json
+data/generated/seed_data.db

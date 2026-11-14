@@ -1,0 +1,1402 @@
+[
+  {
+    "course_id":"CRS-000001",
+    "course_name":"Python Programming",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000002",
+    "course_name":"Java Programming",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000003",
+    "course_name":"Database Management",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000004",
+    "course_name":"Data Structures",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000005",
+    "course_name":"Web Development",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000006",
+    "course_name":"Machine Learning",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000007",
+    "course_name":"Artificial Intelligence",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000008",
+    "course_name":"Cloud Computing",
+    "department":"Information Technology",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000009",
+    "course_name":"Computer Networks",
+    "department":"Information Technology",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000010",
+    "course_name":"Cyber Security",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000011",
+    "course_name":"Software Engineering",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000012",
+    "course_name":"Operating Systems",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000013",
+    "course_name":"Data Analytics",
+    "department":"Data Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000014",
+    "course_name":"Deep Learning",
+    "department":"Data Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000015",
+    "course_name":"Statistics",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000016",
+    "course_name":"Business Communication",
+    "department":"Management",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000017",
+    "course_name":"Project Management",
+    "department":"Management",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000018",
+    "course_name":"Digital Electronics",
+    "department":"Electronics",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000019",
+    "course_name":"Engineering Mathematics",
+    "department":"Mathematics",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000020",
+    "course_name":"Information Systems",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000021",
+    "course_name":"Python Programming - Foundation",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000022",
+    "course_name":"Java Programming - Foundation",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000023",
+    "course_name":"Database Management - Foundation",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000024",
+    "course_name":"Data Structures - Foundation",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000025",
+    "course_name":"Web Development - Foundation",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000026",
+    "course_name":"Machine Learning - Foundation",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000027",
+    "course_name":"Artificial Intelligence - Foundation",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000028",
+    "course_name":"Cloud Computing - Foundation",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000029",
+    "course_name":"Computer Networks - Foundation",
+    "department":"Information Technology",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000030",
+    "course_name":"Cyber Security - Foundation",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000031",
+    "course_name":"Software Engineering - Foundation",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000032",
+    "course_name":"Operating Systems - Foundation",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000033",
+    "course_name":"Data Analytics - Foundation",
+    "department":"Data Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000034",
+    "course_name":"Deep Learning - Foundation",
+    "department":"Data Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000035",
+    "course_name":"Statistics - Foundation",
+    "department":"Mathematics",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000036",
+    "course_name":"Business Communication - Foundation",
+    "department":"Management",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000037",
+    "course_name":"Project Management - Foundation",
+    "department":"Management",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000038",
+    "course_name":"Digital Electronics - Foundation",
+    "department":"Electronics",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000039",
+    "course_name":"Engineering Mathematics - Foundation",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000040",
+    "course_name":"Information Systems - Foundation",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000041",
+    "course_name":"Python Programming - Intermediate",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000042",
+    "course_name":"Java Programming - Intermediate",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000043",
+    "course_name":"Database Management - Intermediate",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000044",
+    "course_name":"Data Structures - Intermediate",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000045",
+    "course_name":"Web Development - Intermediate",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000046",
+    "course_name":"Machine Learning - Intermediate",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000047",
+    "course_name":"Artificial Intelligence - Intermediate",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000048",
+    "course_name":"Cloud Computing - Intermediate",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000049",
+    "course_name":"Computer Networks - Intermediate",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000050",
+    "course_name":"Cyber Security - Intermediate",
+    "department":"Information Technology",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000051",
+    "course_name":"Software Engineering - Intermediate",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000052",
+    "course_name":"Operating Systems - Intermediate",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000053",
+    "course_name":"Data Analytics - Intermediate",
+    "department":"Data Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000054",
+    "course_name":"Deep Learning - Intermediate",
+    "department":"Data Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000055",
+    "course_name":"Statistics - Intermediate",
+    "department":"Mathematics",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000056",
+    "course_name":"Business Communication - Intermediate",
+    "department":"Management",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000057",
+    "course_name":"Project Management - Intermediate",
+    "department":"Management",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000058",
+    "course_name":"Digital Electronics - Intermediate",
+    "department":"Electronics",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000059",
+    "course_name":"Engineering Mathematics - Intermediate",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000060",
+    "course_name":"Information Systems - Intermediate",
+    "department":"Information Technology",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000061",
+    "course_name":"Python Programming - Advanced",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000062",
+    "course_name":"Java Programming - Advanced",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000063",
+    "course_name":"Database Management - Advanced",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000064",
+    "course_name":"Data Structures - Advanced",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000065",
+    "course_name":"Web Development - Advanced",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000066",
+    "course_name":"Machine Learning - Advanced",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000067",
+    "course_name":"Artificial Intelligence - Advanced",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000068",
+    "course_name":"Cloud Computing - Advanced",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000069",
+    "course_name":"Computer Networks - Advanced",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000070",
+    "course_name":"Cyber Security - Advanced",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000071",
+    "course_name":"Software Engineering - Advanced",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000072",
+    "course_name":"Operating Systems - Advanced",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000073",
+    "course_name":"Data Analytics - Advanced",
+    "department":"Data Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000074",
+    "course_name":"Deep Learning - Advanced",
+    "department":"Data Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000075",
+    "course_name":"Statistics - Advanced",
+    "department":"Mathematics",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000076",
+    "course_name":"Business Communication - Advanced",
+    "department":"Management",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000077",
+    "course_name":"Project Management - Advanced",
+    "department":"Management",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000078",
+    "course_name":"Digital Electronics - Advanced",
+    "department":"Electronics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000079",
+    "course_name":"Engineering Mathematics - Advanced",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000080",
+    "course_name":"Information Systems - Advanced",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000081",
+    "course_name":"Python Programming - Applied",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000082",
+    "course_name":"Java Programming - Applied",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000083",
+    "course_name":"Database Management - Applied",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000084",
+    "course_name":"Data Structures - Applied",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000085",
+    "course_name":"Web Development - Applied",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000086",
+    "course_name":"Machine Learning - Applied",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000087",
+    "course_name":"Artificial Intelligence - Applied",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000088",
+    "course_name":"Cloud Computing - Applied",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000089",
+    "course_name":"Computer Networks - Applied",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000090",
+    "course_name":"Cyber Security - Applied",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000091",
+    "course_name":"Software Engineering - Applied",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000092",
+    "course_name":"Operating Systems - Applied",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000093",
+    "course_name":"Data Analytics - Applied",
+    "department":"Data Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000094",
+    "course_name":"Deep Learning - Applied",
+    "department":"Data Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000095",
+    "course_name":"Statistics - Applied",
+    "department":"Mathematics",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000096",
+    "course_name":"Business Communication - Applied",
+    "department":"Management",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000097",
+    "course_name":"Project Management - Applied",
+    "department":"Management",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000098",
+    "course_name":"Digital Electronics - Applied",
+    "department":"Electronics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000099",
+    "course_name":"Engineering Mathematics - Applied",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000100",
+    "course_name":"Information Systems - Applied",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000101",
+    "course_name":"Python Programming - Professional",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000102",
+    "course_name":"Java Programming - Professional",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000103",
+    "course_name":"Database Management - Professional",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000104",
+    "course_name":"Data Structures - Professional",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000105",
+    "course_name":"Web Development - Professional",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000106",
+    "course_name":"Machine Learning - Professional",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000107",
+    "course_name":"Artificial Intelligence - Professional",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000108",
+    "course_name":"Cloud Computing - Professional",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000109",
+    "course_name":"Computer Networks - Professional",
+    "department":"Information Technology",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000110",
+    "course_name":"Cyber Security - Professional",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000111",
+    "course_name":"Software Engineering - Professional",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000112",
+    "course_name":"Operating Systems - Professional",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000113",
+    "course_name":"Data Analytics - Professional",
+    "department":"Data Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000114",
+    "course_name":"Deep Learning - Professional",
+    "department":"Data Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000115",
+    "course_name":"Statistics - Professional",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000116",
+    "course_name":"Business Communication - Professional",
+    "department":"Management",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000117",
+    "course_name":"Project Management - Professional",
+    "department":"Management",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000118",
+    "course_name":"Digital Electronics - Professional",
+    "department":"Electronics",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000119",
+    "course_name":"Engineering Mathematics - Professional",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000120",
+    "course_name":"Information Systems - Professional",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000121",
+    "course_name":"Python Programming - Specialization",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000122",
+    "course_name":"Java Programming - Specialization",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000123",
+    "course_name":"Database Management - Specialization",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000124",
+    "course_name":"Data Structures - Specialization",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000125",
+    "course_name":"Web Development - Specialization",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000126",
+    "course_name":"Machine Learning - Specialization",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000127",
+    "course_name":"Artificial Intelligence - Specialization",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000128",
+    "course_name":"Cloud Computing - Specialization",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000129",
+    "course_name":"Computer Networks - Specialization",
+    "department":"Information Technology",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000130",
+    "course_name":"Cyber Security - Specialization",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000131",
+    "course_name":"Software Engineering - Specialization",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000132",
+    "course_name":"Operating Systems - Specialization",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000133",
+    "course_name":"Data Analytics - Specialization",
+    "department":"Data Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000134",
+    "course_name":"Deep Learning - Specialization",
+    "department":"Data Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000135",
+    "course_name":"Statistics - Specialization",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000136",
+    "course_name":"Business Communication - Specialization",
+    "department":"Management",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000137",
+    "course_name":"Project Management - Specialization",
+    "department":"Management",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000138",
+    "course_name":"Digital Electronics - Specialization",
+    "department":"Electronics",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000139",
+    "course_name":"Engineering Mathematics - Specialization",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000140",
+    "course_name":"Information Systems - Specialization",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000141",
+    "course_name":"Python Programming - Research",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000142",
+    "course_name":"Java Programming - Research",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000143",
+    "course_name":"Database Management - Research",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000144",
+    "course_name":"Data Structures - Research",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000145",
+    "course_name":"Web Development - Research",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000146",
+    "course_name":"Machine Learning - Research",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000147",
+    "course_name":"Artificial Intelligence - Research",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000148",
+    "course_name":"Cloud Computing - Research",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000149",
+    "course_name":"Computer Networks - Research",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000150",
+    "course_name":"Cyber Security - Research",
+    "department":"Information Technology",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000151",
+    "course_name":"Software Engineering - Research",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000152",
+    "course_name":"Operating Systems - Research",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000153",
+    "course_name":"Data Analytics - Research",
+    "department":"Data Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000154",
+    "course_name":"Deep Learning - Research",
+    "department":"Data Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000155",
+    "course_name":"Statistics - Research",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000156",
+    "course_name":"Business Communication - Research",
+    "department":"Management",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000157",
+    "course_name":"Project Management - Research",
+    "department":"Management",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000158",
+    "course_name":"Digital Electronics - Research",
+    "department":"Electronics",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000159",
+    "course_name":"Engineering Mathematics - Research",
+    "department":"Mathematics",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000160",
+    "course_name":"Information Systems - Research",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000161",
+    "course_name":"Python Programming - Practicum",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000162",
+    "course_name":"Java Programming - Practicum",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000163",
+    "course_name":"Database Management - Practicum",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000164",
+    "course_name":"Data Structures - Practicum",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000165",
+    "course_name":"Web Development - Practicum",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000166",
+    "course_name":"Machine Learning - Practicum",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000167",
+    "course_name":"Artificial Intelligence - Practicum",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000168",
+    "course_name":"Cloud Computing - Practicum",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000169",
+    "course_name":"Computer Networks - Practicum",
+    "department":"Information Technology",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000170",
+    "course_name":"Cyber Security - Practicum",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000171",
+    "course_name":"Software Engineering - Practicum",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000172",
+    "course_name":"Operating Systems - Practicum",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000173",
+    "course_name":"Data Analytics - Practicum",
+    "department":"Data Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000174",
+    "course_name":"Deep Learning - Practicum",
+    "department":"Data Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000175",
+    "course_name":"Statistics - Practicum",
+    "department":"Mathematics",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000176",
+    "course_name":"Business Communication - Practicum",
+    "department":"Management",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000177",
+    "course_name":"Project Management - Practicum",
+    "department":"Management",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000178",
+    "course_name":"Digital Electronics - Practicum",
+    "department":"Electronics",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000179",
+    "course_name":"Engineering Mathematics - Practicum",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000180",
+    "course_name":"Information Systems - Practicum",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000181",
+    "course_name":"Python Programming - Capstone",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000182",
+    "course_name":"Java Programming - Capstone",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000183",
+    "course_name":"Database Management - Capstone",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000184",
+    "course_name":"Data Structures - Capstone",
+    "department":"Computer Science",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000185",
+    "course_name":"Web Development - Capstone",
+    "department":"Computer Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000186",
+    "course_name":"Machine Learning - Capstone",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000187",
+    "course_name":"Artificial Intelligence - Capstone",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000188",
+    "course_name":"Cloud Computing - Capstone",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000189",
+    "course_name":"Computer Networks - Capstone",
+    "department":"Information Technology",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000190",
+    "course_name":"Cyber Security - Capstone",
+    "department":"Information Technology",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000191",
+    "course_name":"Software Engineering - Capstone",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000192",
+    "course_name":"Operating Systems - Capstone",
+    "department":"Computer Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000193",
+    "course_name":"Data Analytics - Capstone",
+    "department":"Data Science",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000194",
+    "course_name":"Deep Learning - Capstone",
+    "department":"Data Science",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000195",
+    "course_name":"Statistics - Capstone",
+    "department":"Mathematics",
+    "credits":2,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000196",
+    "course_name":"Business Communication - Capstone",
+    "department":"Management",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000197",
+    "course_name":"Project Management - Capstone",
+    "department":"Management",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000198",
+    "course_name":"Digital Electronics - Capstone",
+    "department":"Electronics",
+    "credits":3,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000199",
+    "course_name":"Engineering Mathematics - Capstone",
+    "department":"Mathematics",
+    "credits":4,
+    "status":"active"
+  },
+  {
+    "course_id":"CRS-000200",
+    "course_name":"Information Systems - Capstone",
+    "department":"Information Technology",
+    "credits":3,
+    "status":"active"
+  }
+]

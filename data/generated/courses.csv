@@ -1,0 +1,201 @@
+course_id,course_name,department,credits,status
+CRS-000001,Python Programming,Computer Science,2,active
+CRS-000002,Java Programming,Computer Science,4,active
+CRS-000003,Database Management,Computer Science,4,active
+CRS-000004,Data Structures,Computer Science,4,active
+CRS-000005,Web Development,Computer Science,2,active
+CRS-000006,Machine Learning,Computer Science,3,active
+CRS-000007,Artificial Intelligence,Computer Science,2,active
+CRS-000008,Cloud Computing,Information Technology,2,active
+CRS-000009,Computer Networks,Information Technology,2,active
+CRS-000010,Cyber Security,Information Technology,3,active
+CRS-000011,Software Engineering,Computer Science,2,active
+CRS-000012,Operating Systems,Computer Science,3,active
+CRS-000013,Data Analytics,Data Science,2,active
+CRS-000014,Deep Learning,Data Science,3,active
+CRS-000015,Statistics,Mathematics,2,active
+CRS-000016,Business Communication,Management,4,active
+CRS-000017,Project Management,Management,3,active
+CRS-000018,Digital Electronics,Electronics,4,active
+CRS-000019,Engineering Mathematics,Mathematics,3,active
+CRS-000020,Information Systems,Information Technology,4,active
+CRS-000021,Python Programming - Foundation,Computer Science,2,active
+CRS-000022,Java Programming - Foundation,Computer Science,3,active
+CRS-000023,Database Management - Foundation,Computer Science,2,active
+CRS-000024,Data Structures - Foundation,Computer Science,4,active
+CRS-000025,Web Development - Foundation,Computer Science,4,active
+CRS-000026,Machine Learning - Foundation,Computer Science,2,active
+CRS-000027,Artificial Intelligence - Foundation,Computer Science,2,active
+CRS-000028,Cloud Computing - Foundation,Information Technology,4,active
+CRS-000029,Computer Networks - Foundation,Information Technology,2,active
+CRS-000030,Cyber Security - Foundation,Information Technology,3,active
+CRS-000031,Software Engineering - Foundation,Computer Science,3,active
+CRS-000032,Operating Systems - Foundation,Computer Science,4,active
+CRS-000033,Data Analytics - Foundation,Data Science,3,active
+CRS-000034,Deep Learning - Foundation,Data Science,2,active
+CRS-000035,Statistics - Foundation,Mathematics,4,active
+CRS-000036,Business Communication - Foundation,Management,2,active
+CRS-000037,Project Management - Foundation,Management,2,active
+CRS-000038,Digital Electronics - Foundation,Electronics,4,active
+CRS-000039,Engineering Mathematics - Foundation,Mathematics,2,active
+CRS-000040,Information Systems - Foundation,Information Technology,3,active
+CRS-000041,Python Programming - Intermediate,Computer Science,4,active
+CRS-000042,Java Programming - Intermediate,Computer Science,3,active
+CRS-000043,Database Management - Intermediate,Computer Science,4,active
+CRS-000044,Data Structures - Intermediate,Computer Science,4,active
+CRS-000045,Web Development - Intermediate,Computer Science,2,active
+CRS-000046,Machine Learning - Intermediate,Computer Science,2,active
+CRS-000047,Artificial Intelligence - Intermediate,Computer Science,4,active
+CRS-000048,Cloud Computing - Intermediate,Information Technology,3,active
+CRS-000049,Computer Networks - Intermediate,Information Technology,3,active
+CRS-000050,Cyber Security - Intermediate,Information Technology,2,active
+CRS-000051,Software Engineering - Intermediate,Computer Science,3,active
+CRS-000052,Operating Systems - Intermediate,Computer Science,4,active
+CRS-000053,Data Analytics - Intermediate,Data Science,4,active
+CRS-000054,Deep Learning - Intermediate,Data Science,4,active
+CRS-000055,Statistics - Intermediate,Mathematics,4,active
+CRS-000056,Business Communication - Intermediate,Management,2,active
+CRS-000057,Project Management - Intermediate,Management,4,active
+CRS-000058,Digital Electronics - Intermediate,Electronics,3,active
+CRS-000059,Engineering Mathematics - Intermediate,Mathematics,2,active
+CRS-000060,Information Systems - Intermediate,Information Technology,2,active
+CRS-000061,Python Programming - Advanced,Computer Science,3,active
+CRS-000062,Java Programming - Advanced,Computer Science,4,active
+CRS-000063,Database Management - Advanced,Computer Science,3,active
+CRS-000064,Data Structures - Advanced,Computer Science,4,active
+CRS-000065,Web Development - Advanced,Computer Science,4,active
+CRS-000066,Machine Learning - Advanced,Computer Science,2,active
+CRS-000067,Artificial Intelligence - Advanced,Computer Science,3,active
+CRS-000068,Cloud Computing - Advanced,Information Technology,3,active
+CRS-000069,Computer Networks - Advanced,Information Technology,3,active
+CRS-000070,Cyber Security - Advanced,Information Technology,4,active
+CRS-000071,Software Engineering - Advanced,Computer Science,2,active
+CRS-000072,Operating Systems - Advanced,Computer Science,3,active
+CRS-000073,Data Analytics - Advanced,Data Science,4,active
+CRS-000074,Deep Learning - Advanced,Data Science,3,active
+CRS-000075,Statistics - Advanced,Mathematics,4,active
+CRS-000076,Business Communication - Advanced,Management,4,active
+CRS-000077,Project Management - Advanced,Management,3,active
+CRS-000078,Digital Electronics - Advanced,Electronics,2,active
+CRS-000079,Engineering Mathematics - Advanced,Mathematics,2,active
+CRS-000080,Information Systems - Advanced,Information Technology,4,active
+CRS-000081,Python Programming - Applied,Computer Science,4,active
+CRS-000082,Java Programming - Applied,Computer Science,2,active
+CRS-000083,Database Management - Applied,Computer Science,2,active
+CRS-000084,Data Structures - Applied,Computer Science,3,active
+CRS-000085,Web Development - Applied,Computer Science,4,active
+CRS-000086,Machine Learning - Applied,Computer Science,3,active
+CRS-000087,Artificial Intelligence - Applied,Computer Science,3,active
+CRS-000088,Cloud Computing - Applied,Information Technology,4,active
+CRS-000089,Computer Networks - Applied,Information Technology,3,active
+CRS-000090,Cyber Security - Applied,Information Technology,4,active
+CRS-000091,Software Engineering - Applied,Computer Science,3,active
+CRS-000092,Operating Systems - Applied,Computer Science,3,active
+CRS-000093,Data Analytics - Applied,Data Science,3,active
+CRS-000094,Deep Learning - Applied,Data Science,3,active
+CRS-000095,Statistics - Applied,Mathematics,3,active
+CRS-000096,Business Communication - Applied,Management,3,active
+CRS-000097,Project Management - Applied,Management,4,active
+CRS-000098,Digital Electronics - Applied,Electronics,2,active
+CRS-000099,Engineering Mathematics - Applied,Mathematics,2,active
+CRS-000100,Information Systems - Applied,Information Technology,3,active
+CRS-000101,Python Programming - Professional,Computer Science,2,active
+CRS-000102,Java Programming - Professional,Computer Science,2,active
+CRS-000103,Database Management - Professional,Computer Science,3,active
+CRS-000104,Data Structures - Professional,Computer Science,4,active
+CRS-000105,Web Development - Professional,Computer Science,3,active
+CRS-000106,Machine Learning - Professional,Computer Science,4,active
+CRS-000107,Artificial Intelligence - Professional,Computer Science,2,active
+CRS-000108,Cloud Computing - Professional,Information Technology,4,active
+CRS-000109,Computer Networks - Professional,Information Technology,2,active
+CRS-000110,Cyber Security - Professional,Information Technology,3,active
+CRS-000111,Software Engineering - Professional,Computer Science,2,active
+CRS-000112,Operating Systems - Professional,Computer Science,3,active
+CRS-000113,Data Analytics - Professional,Data Science,3,active
+CRS-000114,Deep Learning - Professional,Data Science,3,active
+CRS-000115,Statistics - Professional,Mathematics,2,active
+CRS-000116,Business Communication - Professional,Management,4,active
+CRS-000117,Project Management - Professional,Management,2,active
+CRS-000118,Digital Electronics - Professional,Electronics,4,active
+CRS-000119,Engineering Mathematics - Professional,Mathematics,2,active
+CRS-000120,Information Systems - Professional,Information Technology,3,active
+CRS-000121,Python Programming - Specialization,Computer Science,4,active
+CRS-000122,Java Programming - Specialization,Computer Science,2,active
+CRS-000123,Database Management - Specialization,Computer Science,3,active
+CRS-000124,Data Structures - Specialization,Computer Science,3,active
+CRS-000125,Web Development - Specialization,Computer Science,2,active
+CRS-000126,Machine Learning - Specialization,Computer Science,3,active
+CRS-000127,Artificial Intelligence - Specialization,Computer Science,4,active
+CRS-000128,Cloud Computing - Specialization,Information Technology,4,active
+CRS-000129,Computer Networks - Specialization,Information Technology,2,active
+CRS-000130,Cyber Security - Specialization,Information Technology,3,active
+CRS-000131,Software Engineering - Specialization,Computer Science,4,active
+CRS-000132,Operating Systems - Specialization,Computer Science,2,active
+CRS-000133,Data Analytics - Specialization,Data Science,3,active
+CRS-000134,Deep Learning - Specialization,Data Science,4,active
+CRS-000135,Statistics - Specialization,Mathematics,2,active
+CRS-000136,Business Communication - Specialization,Management,3,active
+CRS-000137,Project Management - Specialization,Management,3,active
+CRS-000138,Digital Electronics - Specialization,Electronics,4,active
+CRS-000139,Engineering Mathematics - Specialization,Mathematics,2,active
+CRS-000140,Information Systems - Specialization,Information Technology,4,active
+CRS-000141,Python Programming - Research,Computer Science,2,active
+CRS-000142,Java Programming - Research,Computer Science,2,active
+CRS-000143,Database Management - Research,Computer Science,4,active
+CRS-000144,Data Structures - Research,Computer Science,4,active
+CRS-000145,Web Development - Research,Computer Science,2,active
+CRS-000146,Machine Learning - Research,Computer Science,3,active
+CRS-000147,Artificial Intelligence - Research,Computer Science,2,active
+CRS-000148,Cloud Computing - Research,Information Technology,4,active
+CRS-000149,Computer Networks - Research,Information Technology,3,active
+CRS-000150,Cyber Security - Research,Information Technology,2,active
+CRS-000151,Software Engineering - Research,Computer Science,4,active
+CRS-000152,Operating Systems - Research,Computer Science,2,active
+CRS-000153,Data Analytics - Research,Data Science,2,active
+CRS-000154,Deep Learning - Research,Data Science,2,active
+CRS-000155,Statistics - Research,Mathematics,2,active
+CRS-000156,Business Communication - Research,Management,4,active
+CRS-000157,Project Management - Research,Management,3,active
+CRS-000158,Digital Electronics - Research,Electronics,3,active
+CRS-000159,Engineering Mathematics - Research,Mathematics,3,active
+CRS-000160,Information Systems - Research,Information Technology,3,active
+CRS-000161,Python Programming - Practicum,Computer Science,3,active
+CRS-000162,Java Programming - Practicum,Computer Science,3,active
+CRS-000163,Database Management - Practicum,Computer Science,2,active
+CRS-000164,Data Structures - Practicum,Computer Science,2,active
+CRS-000165,Web Development - Practicum,Computer Science,4,active
+CRS-000166,Machine Learning - Practicum,Computer Science,3,active
+CRS-000167,Artificial Intelligence - Practicum,Computer Science,4,active
+CRS-000168,Cloud Computing - Practicum,Information Technology,4,active
+CRS-000169,Computer Networks - Practicum,Information Technology,2,active
+CRS-000170,Cyber Security - Practicum,Information Technology,4,active
+CRS-000171,Software Engineering - Practicum,Computer Science,4,active
+CRS-000172,Operating Systems - Practicum,Computer Science,2,active
+CRS-000173,Data Analytics - Practicum,Data Science,3,active
+CRS-000174,Deep Learning - Practicum,Data Science,4,active
+CRS-000175,Statistics - Practicum,Mathematics,4,active
+CRS-000176,Business Communication - Practicum,Management,3,active
+CRS-000177,Project Management - Practicum,Management,2,active
+CRS-000178,Digital Electronics - Practicum,Electronics,4,active
+CRS-000179,Engineering Mathematics - Practicum,Mathematics,2,active
+CRS-000180,Information Systems - Practicum,Information Technology,3,active
+CRS-000181,Python Programming - Capstone,Computer Science,4,active
+CRS-000182,Java Programming - Capstone,Computer Science,2,active
+CRS-000183,Database Management - Capstone,Computer Science,3,active
+CRS-000184,Data Structures - Capstone,Computer Science,3,active
+CRS-000185,Web Development - Capstone,Computer Science,2,active
+CRS-000186,Machine Learning - Capstone,Computer Science,4,active
+CRS-000187,Artificial Intelligence - Capstone,Computer Science,4,active
+CRS-000188,Cloud Computing - Capstone,Information Technology,4,active
+CRS-000189,Computer Networks - Capstone,Information Technology,2,active
+CRS-000190,Cyber Security - Capstone,Information Technology,4,active
+CRS-000191,Software Engineering - Capstone,Computer Science,4,active
+CRS-000192,Operating Systems - Capstone,Computer Science,4,active
+CRS-000193,Data Analytics - Capstone,Data Science,4,active
+CRS-000194,Deep Learning - Capstone,Data Science,2,active
+CRS-000195,Statistics - Capstone,Mathematics,2,active
+CRS-000196,Business Communication - Capstone,Management,4,active
+CRS-000197,Project Management - Capstone,Management,4,active
+CRS-000198,Digital Electronics - Capstone,Electronics,3,active
+CRS-000199,Engineering Mathematics - Capstone,Mathematics,4,active
+CRS-000200,Information Systems - Capstone,Information Technology,3,active
