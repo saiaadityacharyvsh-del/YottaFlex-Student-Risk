@@ -1,6 +1,6 @@
-
-Flask
-pandas
-Faker
-Flask-SQLAlchemy
-pytest
+Flask>=3.0,<4.0
+pandas>=2.0
+Faker>=20.0
+Flask-SQLAlchemy>=3.1
+pytest>=8.0
+gunicorn>=22.0

@@ -31,3 +31,5 @@ data/current_hashes.csv
 data/generated/attendance_events.csv
 data/generated/json/attendance_events.json
 data/generated/seed_data.db
+
+# Keep compressed deployment seed tracked; ignore only the uncompressed local DB.

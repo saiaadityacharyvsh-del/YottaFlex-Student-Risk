@@ -1,167 +1,130 @@
-# YottaFlex – Student Risk Data System
+# YottaFlex – Student Risk Intelligence Dashboard
 
-## 1. Project Overview
+A Flask dashboard built on the YottaFlex synthetic student-risk dataset. It provides an at-a-glance risk overview, historical attendance trend, department coverage, searchable student directory, and individual learner profiles.
 
-YottaFlex is a synthetic student-risk data generation and feature engineering project.
+**All records in this project are synthetic. No real student personal data is used.**
 
-It generates student, course, enrollment, attendance, assessment, LMS activity, support case, intervention, and outcome records. It validates data quality and relationships and builds student-level features for risk analysis.
+## Dashboard features
 
-All generated records are synthetic. No real student personal data is used.
+- Overview of 5,000 students and active-student count
+- Rule-based High / Medium / Low risk distribution
+- Monthly attendance trend calculated from attendance events
+- Department enrollment coverage
+- Search by student name, ID, or email
+- Filter by risk level and student status
+- Paginated student directory
+- Individual profile with risk signals, courses, recent attendance, and assessment history
+- Health endpoint at `/health`
 
-## 2. Technology Stack
+## Technology
 
-- Python
-- Pandas
-- Faker
-- Flask
-- Flask-SQLAlchemy
+- Python and Flask
 - SQLite
-- Pytest
+- Bootstrap 5 and custom CSS
+- Chart.js
+- Gunicorn for production serving
 
-## 3. Dataset Configuration
+## Dataset
 
-The generator supports two modes:
+The dashboard uses the full generated SQLite dataset in `data/generated/seed_data.db` when available locally. That file is intentionally excluded from normal Git tracking because it is approximately 130 MB.
 
-**Starter dataset**
-```powershell
-python generator/generate_data.py starter
-```
+For deployment, `data/dashboard_seed.db.gz` is included in the repository. It is a compressed copy of the synthetic seed database (approximately 19 MB). On first startup, the app expands it to `/tmp/yottaflex_dashboard.db` and opens it read-only. This avoids requiring a persistent database disk for the demonstration dashboard.
 
-**Full dataset**
-```powershell
-python generator/generate_data.py full
-```
+Dataset counts recorded in the supplied project:
+- 5,000 students
+- 200 courses
+- 20,000 enrollments
+- 986,314 attendance events
+- 600 assessments
+- 60,000 assessment results
+- 100,000 LMS activity records
+- 5,008 support cases
+- 5,012 interventions
+- 873 outcomes
+- 5,000 student feature rows
+- 5,000 ground-truth rows
 
-Full dataset configuration:
+The database is a packaged snapshot. The dashboard does not modify student records.
 
-| Entity | Target records |
+## Risk indicator methodology
+
+The displayed score is a transparent demonstration indicator, **not a trained machine-learning prediction** and not a validated real-world student-risk assessment.
+
+| Historical signal | Points |
 |---|---:|
-| Students | 5,000 |
-| Courses | 200 |
-| Enrollments | 20,000 |
-| Assessments | 600 |
-| Assessment results | 60,000 |
-| LMS activities | 100,000 |
-| Attendance events | Generated across the academic year |
-| Support cases | Generated per student |
-| Interventions | Generated per student |
-| Outcomes | Generated for eligible completed interventions |
+| Attendance below 60% | +40 |
+| Attendance from 60% to below 75% | +25 |
+| Assessment average below 50% | +35 |
+| Assessment average from 50% to below 60% | +20 |
+| LMS activities below 5 | +25 |
+| LMS activities from 5 to below 10 | +15 |
+| Each missed assessment | +5, capped at +15 |
 
-Random seed: `20261022`
+The score is capped at 100:
+- **High:** 60–100
+- **Medium:** 30–59
+- **Low:** 0–29
 
-Academic year: August 1, 2026 – July 31, 2027.
+Only available historical features contribute points. Missing attendance or assessment data is not automatically treated as failure. The dashboard methodology is separate from the project's held-out future `ground_truth` labels; those labels are not used to calculate the displayed score.
 
-## 4. Feature Engineering
+## Run locally (Windows PowerShell)
 
-Run:
+1. Open the project folder in VS Code.
+2. Create a virtual environment:
 
-```powershell
-python generator/build_features.py
-```
+   ```powershell
+   python -m venv venv
+   .\venv\Scripts\Activate.ps1
+   ```
 
-Output: `data/generated/student_risk_features.csv`
+3. Install dependencies:
 
-Features include attendance, assessment history, and LMS activity.
+   ```powershell
+   pip install -r requirements.txt
+   ```
 
-Important rules:
-- Historical feature cutoff: November 1, 2026.
-- Future assessment records are excluded from historical features.
-- Approved absences are excluded from the attendance percentage denominator.
-- Missing assessment information is not automatically treated as failure.
-- Missingness indicators are retained.
+4. Start the app:
 
-## 5. Ground Truth
+   ```powershell
+   python app.py
+   ```
 
-Output: `data/generated/ground_truth.csv`
+5. Open `http://127.0.0.1:5000`.
 
-Future evaluation date: November 10, 2026.
+If you have the full local database at `data/generated/seed_data.db`, the app uses it directly. Otherwise it expands the committed gzip seed file on first startup.
 
-Students are labelled at risk when an evaluated future result contains a submitted score below 50 or a missed assessment. Students without evaluated results remain unlabelled.
+## Deploy to Render
 
-Ground-truth labels are kept separate from historical features. These are synthetic evaluation labels, not validated real-world predictions.
+1. Push the project to a GitHub repository. Make sure `data/dashboard_seed.db.gz` is included in the commit. Do **not** add the 130 MB uncompressed `seed_data.db` or the 102 MB raw `attendance_events.csv` to GitHub.
+2. In Render, choose **New + → Web Service** and connect the repository.
+3. Use these settings:
 
-## 6. Data Dictionary
+   - **Runtime:** Python
+   - **Build command:** `pip install -r requirements.txt`
+   - **Start command:** `gunicorn app:app`
+   - **Health check path:** `/health` (if the field is shown)
 
-See `docs/data_dictionary.md` for entity fields, ID formats, allowed values, relationships, and validation rules.
+4. Deploy. The first startup expands the compressed seed database, so allow a little extra startup time.
+5. Open the generated `onrender.com` URL and check that the overview cards and student directory load.
 
-## 7. Anomaly Testing
+No persistent disk is required for this read-only demo. Render's temporary filesystem is sufficient because the packaged database is re-expanded on each fresh instance. If you later add editing, uploads, or live data ingestion, move to a persistent managed database rather than writing into this packaged snapshot.
 
-See `docs/anomaly_catalog.md`.
+## API routes
 
-Five scenarios are covered:
-1. Future assessment grade leakage.
-2. Incorrect attendance denominator.
-3. Withdrawn student with active enrollment.
-4. Intervention before trigger date.
-5. Missing assessment interpreted as failure.
+- `GET /api/overview` – KPI, risk distribution, attendance trend, departments, and priority students
+- `GET /api/students?q=&risk=&status=&page=&per_page=` – filtered and paginated student list
+- `GET /api/students/<student_id>` – individual student profile
+- `GET /health` – application/database health
 
-Run:
+## Existing data-generation and validation workflow
 
-```powershell
-python tests/validate_anomalies.py
-```
+The original generator, feature engineering scripts, data dictionary, anomaly catalog, reproducibility notes, and validation scripts are retained. See `docs/` and `generator/`.
 
-These are isolated scenario-level checks. They do not modify the clean baseline datasets.
+For the original data workflow, follow the commands in the relevant scripts and documentation. The dashboard does not regenerate or overwrite those datasets.
 
-## 8. Validation
+## Limitations
 
-Run all validation scripts:
-
-```powershell
-python tests/run_all_validations.py
-```
-
-Latest recorded result:
-- Total scripts: 12
-- Passed: 12
-- Failed: 0
-
-Run the validation command again after regenerating data.
-
-## 9. Installation and Setup
-
-Create and activate a virtual environment:
-
-```powershell
-python -m venv venv
-.\venv\Scripts\Activate.ps1
-```
-
-Install dependencies:
-
-```powershell
-pip install -r requirements.txt
-```
-
-Generate data, build features, and validate:
-
-```powershell
-python generator/generate_data.py full
-python generator/build_features.py
-python tests/run_all_validations.py
-```
-
-## 10. Flask Application
-
-The project includes Flask and SQLAlchemy model definitions for the core entities.
-
-Start the application:
-
-```powershell
-python app.py
-```
-
-Local development address: `http://127.0.0.1:5000`
-
-## 11. Limitations
-
-- All records are synthetic.
-- Risk labels are rule-based evaluation targets, not proof of predictive model performance.
-- Anomaly tests are isolated scenario checks, not full end-to-end fault injection.
-- The current focus is data generation, feature engineering, data quality, and validation.
-
-## 12. Reproducibility
-
-The fixed random seed supports repeatable data generation.
-
-For reproducibility testing, generate the full dataset twice using the same code and seed, rebuild derived features, and compare SHA-256 hashes of the resulting CSV files.
+- Synthetic data only.
+- Risk score is a simple explainable rule-based indicator, not a trained or validated model.
+- Ground-truth labels are future evaluation targets and are kept separate from the displayed historical risk score.
+- The packaged dashboard database is read-only and represents a fixed snapshot.

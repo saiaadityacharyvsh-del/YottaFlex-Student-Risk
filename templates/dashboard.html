@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Intelligence | Student Risk Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="{{ url_for('static', filename='css/dashboard.css') }}" rel="stylesheet">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">
+        <div class="brand-mark"><i class="bi bi-activity"></i></div>
+        <div><b>STUDENT INTELLIGENCE</b></div>
+    </div>
+    <div class="nav-caption">WORKSPACE</div>
+    <a class="side-link active" href="#overview"><i class="bi bi-grid-1x2"></i> Overview</a>
+    <a class="side-link" href="#students"><i class="bi bi-people"></i> Students <span class="nav-dot"></span></a>
+    <a class="side-link" href="#insights"><i class="bi bi-graph-up-arrow"></i> Insights</a>
+    <div class="nav-caption mt-4">SYSTEM</div>
+    <a class="side-link" href="#methodology"><i class="bi bi-shield-check"></i> Risk methodology</a>
+    <div class="sidebar-bottom"><div class="data-chip"><i class="bi bi-database-check"></i><div><b>Demo dataset</b><small>5,000 synthetic learners</small></div></div><small class="sidebar-foot">Student Risk Dashboard · v1.0</small></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar">
+      <div class="mobile-brand"><span class="brand-mark"><i class="bi bi-activity"></i></span><b>STUDENT INTELLIGENCE</b></div>
+      <div class="breadcrumb-line">Workspace <i class="bi bi-chevron-right"></i> <b>Overview</b></div>
+      <div class="top-actions"><span class="live-pill"><span></span> DATA CONNECTED</span><div class="avatar">SA</div></div>
+    </header>
+    <div class="content-wrap">
+      <section id="overview" class="page-heading">
+        <div><div class="eyebrow">STUDENT SUCCESS PLATFORM</div><h1>Risk overview</h1><p>Monitor learner engagement, identify early warning signals, and prioritize support.</p></div>
+        <div class="heading-date"><i class="bi bi-calendar3"></i> Historical snapshot · Nov 1, 2026</div>
+      </section>
+      <section class="metric-grid">
+        <article class="metric-card"><div class="metric-top"><span>Total students</span><span class="metric-icon blue"><i class="bi bi-people"></i></span></div><div class="metric-value" id="totalStudents">—</div><div class="metric-note">Across the synthetic dataset</div></article>
+        <article class="metric-card"><div class="metric-top"><span>Active students</span><span class="metric-icon green"><i class="bi bi-person-check"></i></span></div><div class="metric-value" id="activeStudents">—</div><div class="metric-note">Currently marked active</div></article>
+        <article class="metric-card"><div class="metric-top"><span>High risk</span><span class="metric-icon red"><i class="bi bi-exclamation-triangle"></i></span></div><div class="metric-value" id="highRisk">—</div><div class="metric-note"><span class="text-red">Needs priority review</span></div></article>
+        <article class="metric-card"><div class="metric-top"><span>Medium risk</span><span class="metric-icon amber"><i class="bi bi-activity"></i></span></div><div class="metric-value" id="mediumRisk">—</div><div class="metric-note">Monitor and follow up</div></article>
+        <article class="metric-card"><div class="metric-top"><span>Low risk</span><span class="metric-icon teal"><i class="bi bi-shield-check"></i></span></div><div class="metric-value" id="lowRisk">—</div><div class="metric-note">No major warning indicators</div></article>
+      </section>
+      <section id="insights" class="chart-grid">
+        <article class="panel chart-panel"><div class="panel-head"><div><h2>Risk distribution</h2><p>Students grouped by the dashboard indicator</p></div><span class="panel-tag">RISK PROFILE</span></div><div class="chart-area doughnut-area"><canvas id="riskChart"></canvas><div class="donut-center"><b id="riskTotal">—</b><small>STUDENTS</small></div></div><div class="legend-row"><span><i class="legend-dot high"></i> High</span><span><i class="legend-dot medium"></i> Medium</span><span><i class="legend-dot low"></i> Low</span></div></article>
+        <article class="panel chart-panel"><div class="panel-head"><div><h2>Attendance trend</h2><p>Monthly attendance rate from recorded sessions</p></div><span class="panel-tag">HISTORICAL</span></div><div class="chart-area"><canvas id="attendanceChart"></canvas></div></article>
+      </section>
+      <section class="lower-grid">
+        <article class="panel table-panel"><div class="panel-head"><div><h2>Priority students</h2><p>Highest dashboard risk scores</p></div><a href="#students" class="text-link">View all students <i class="bi bi-arrow-right"></i></a></div><div class="table-responsive"><table class="table align-middle mb-0"><thead><tr><th>STUDENT</th><th>RISK SCORE</th><th>KEY SIGNALS</th><th></th></tr></thead><tbody id="priorityBody"><tr><td colspan="4" class="empty-cell">Loading student insights…</td></tr></tbody></table></div></article>
+        <article class="panel department-panel"><div class="panel-head"><div><h2>Department coverage</h2><p>Students enrolled by department</p></div></div><div id="departmentBars" class="department-bars"><div class="empty-cell">Loading departments…</div></div></article>
+      </section>
+      <section id="students" class="panel student-panel">
+        <div class="panel-head student-head"><div><h2>Student directory</h2><p>Search, filter, and inspect individual student indicators</p></div><span class="result-count" id="resultCount">Loading…</span></div>
+        <div class="filter-row"><div class="search-box"><i class="bi bi-search"></i><input id="searchInput" type="search" placeholder="Search by name, student ID, or email…"></div><select id="riskFilter" class="form-select"><option>All</option><option>High</option><option>Medium</option><option>Low</option></select><select id="statusFilter" class="form-select"><option value="All">All statuses</option><option value="active">Active</option><option value="withdrawn">Withdrawn</option></select></div>
+        <div class="table-responsive"><table class="table align-middle student-table"><thead><tr><th>STUDENT</th><th>STATUS</th><th>ATTENDANCE</th><th>ASSESSMENT AVG.</th><th>LMS ACTIVITY</th><th>RISK</th><th></th></tr></thead><tbody id="studentsBody"><tr><td colspan="7" class="empty-cell">Loading students…</td></tr></tbody></table></div>
+        <div class="pagination-row"><small id="pageInfo">—</small><div><button class="btn btn-light btn-sm" id="prevPage"><i class="bi bi-chevron-left"></i></button><button class="btn btn-light btn-sm" id="nextPage"><i class="bi bi-chevron-right"></i></button></div></div>
+      </section>
+      <section id="methodology" class="method-note"><div class="method-icon"><i class="bi bi-info-circle"></i></div><div><b>How to read this dashboard</b><p>Risk scores are transparent, rule-based indicators calculated from historical attendance, assessment average, LMS activity, and missed assessments. This is a demonstration dashboard, not a trained predictive model or a validated real-world student-risk assessment. Missing information is not treated as a failing result.</p></div></section>
+      <footer>© 2026 Student Intelligence <span>Built with Flask · SQLite · Chart.js</span></footer>
+    </div>
+  </main>
+</div>
+<div class="modal fade" id="studentModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><div><div class="eyebrow">LEARNER PROFILE</div><h5 class="modal-title" id="modalName">Student details</h5><div class="small text-muted" id="modalId"></div></div><button type="button" class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body" id="modalBody"><div class="empty-cell">Loading profile…</div></div></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body></html>
