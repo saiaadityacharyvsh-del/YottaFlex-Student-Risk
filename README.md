@@ -95,17 +95,13 @@ If you have the full local database at `data/generated/seed_data.db`, the app us
 
 ## Deploy to Render
 
-1. Push the project to a GitHub repository. Make sure `data/dashboard_seed.db.gz` is included in the commit. Do **not** add the 130 MB uncompressed `seed_data.db` or the 102 MB raw `attendance_events.csv` to GitHub.
-2. In Render, choose **New + → Web Service** and connect the repository.
-3. Use these settings:
+The included [render.yaml](render.yaml) blueprint configures a free web service.
 
-   - **Runtime:** Python
-   - **Build command:** `pip install -r requirements.txt`
-   - **Start command:** `gunicorn app:app`
-   - **Health check path:** `/health` (if the field is shown)
+1. Push the project to GitHub. Make sure `data/dashboard_seed.db.gz` is included in the commit. Do **not** add the 130 MB uncompressed `seed_data.db` or the 102 MB raw `attendance_events.csv` to GitHub.
+2. In Render, choose **New + → Blueprint** and connect the repository.
+3. Render will use `render.yaml`; confirm that the service plan is **Free** and apply the blueprint.
 
-4. Deploy. The first startup expands the compressed seed database, so allow a little extra startup time.
-5. Open the generated `onrender.com` URL and check that the overview cards and student directory load.
+The first startup expands the compressed seed database, so allow a little extra startup time. Free services may spin down after inactivity and take longer to wake. Open the generated `onrender.com` URL and check that the overview cards and student directory load.
 
 No persistent disk is required for this read-only demo. Render's temporary filesystem is sufficient because the packaged database is re-expanded on each fresh instance. If you later add editing, uploads, or live data ingestion, move to a persistent managed database rather than writing into this packaged snapshot.
 
